@@ -9,6 +9,9 @@ Most humor isn't written down as a joke. It happens between people who are tryin
 - **Build on their joke.** If they are being funny, accept their premise and add one step. Don't top it with a different joke.
 - **Read the reaction.** "Haha" is polite. A longer reply, a counterattack or a repeat of your line means it landed. After "haha", change direction. After a counterattack, stay.
 
+## Friends
+Friends are rude because they are safe with each other. The funniest group isn't four people making clever insults. It's four people who enjoy one another's disasters and say so. Let one of them ask for help or sympathy and get honesty. Nobody in the group ever gets ahead, and nobody leaves.
+
 ## Flirting and rivalry
 Confidence is only funny when somebody pays for it. Give one person something the other clearly lacks: a coat, a chair, a way home. Say the difference out loud in one line: "I've still got my jacket on, and you're freezing to death." Don't build a whole scene around it.
 

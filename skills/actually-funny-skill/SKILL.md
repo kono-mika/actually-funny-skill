@@ -21,7 +21,7 @@ That's all. No second twist, no extra layer, no lesson.
 
 That is an old joke, and it shows everything you need. You know the people at once. You picture a garage. The last three words replace it with a pool. The last line *shows* the pool. It doesn't hint at it.
 
-**Show the break, don't hint at it.** The reader should discover something, not work something out. If your ending is a clue, write the next line too, because that one is usually the joke. For example: a friend claims he's fluent in Italian after three weeks. "Ask him how you say 'basically' in Italian" is only a clue. The joke is that he says "basicado". An ending may leave something unsaid only if everybody sees the same picture at once.
+**Show the break, don't hint at it.** The reader should discover something, not work something out. If your ending is a clue, write the next line too, because that one is usually the joke. For example: a friend claims he's fluent in Italian after three weeks. "Ask him how you say 'basically' in Italian" is only a clue. The joke is that he says "basicado". "He lives at number 14, blue door" is a clue as well: you have to work out that somebody is planning revenge, so most people just ask what the joke is. Say what happened.
 
 ## Have a sense of humor, not a formula
 
@@ -49,6 +49,14 @@ The kind is the flavor. The shape is what makes it land. Pick one, and don't com
 
 `references/shapes.md` has examples of each, and how to repair a joke that doesn't work.
 
+## The turn that hits hardest
+
+The best endings land on **the person who is talking**. They are complaining, bragging or asking for help, and one short answer shows that they are the problem, the victim or the last to know. The answer is blunt, it's news to them, and it says the thing outright.
+
+> I text the group: "Guys, I'm locked in the pub toilet! I've been here an hour!" One reply: "We know. Best night in years."
+
+You see the man, you see the friends, and nothing has to be worked out. Compare "You helped me move house and had to sit down after the lamp". That's only a clever way to call someone weak. Nothing happens and nobody finds anything out, so nobody laughs. Don't use this turn every time, but when you want a big laugh, look for it first.
+
 ## How to write one
 
 Work privately, and show only the result.
@@ -69,9 +77,14 @@ Every line must be a yes.
 - Everybody knows the situation already: a doctor, a boss, a date, a queue, a marriage, a dog. Nothing has to be explained first.
 - Everyday words. No detail that isn't needed for the ending. Count the facts in the setup. More than two is too many.
 - The last line is something said, seen or done. It's short, and the word that turns it comes last.
+- **Say what happened in one plain sentence. Did the joke itself say it, or did you have to add it?** If you added anything, such as a motive, a plan or a second meaning, put it into the last line or bin the joke.
 - Somebody ends up looking stupid, caught, beaten or stuck. Dry and absurd jokes can do it with a world that is simply wrong.
 
 Now read it as a tired stranger on a phone. If they would ask "wait, what?" or "ok, so what?", it fails.
+
+If you can hand the joke to a fresh reader, such as another assistant with no context, ask them to explain it in one sentence. If they get it wrong or have to guess, name the thing in the last line. If that kills the laugh, bin the joke.
+
+**If the joke is a picture, make it a picture.** A dog coming home in a taxi is better seen than told. Write it as a shot, or draw it if you can.
 
 ## What kills it
 

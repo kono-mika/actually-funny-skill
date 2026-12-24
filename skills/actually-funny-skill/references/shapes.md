@@ -62,7 +62,15 @@ The weak one wins with one line.
 
 **"Nice line."** You wrote wisdom. Turn it around: let someone say something dumb about the same subject.
 
-Three real repairs:
+**The reader has to connect two things.** Name the thing out loud. Small changes in the last line often do it:
+
+| They have to work it out | They get it |
+|---|---|
+| "Faster!" she moans. "You like that?" "I'm parked till nine." | "Faster!" she moans. "You like that?" "No. I've parked badly." |
+| My friends sit me down, very serious. "Is this about the drinking?" "No. It's about the guitar." | "Is this about the drinking?" "No, keep drinking. Stop singing." |
+| "There's a man living in my wardrobe!" "That's Peter. He's complained about you too." | "There's a man living in my wardrobe!" "That's Peter. He says you snore." |
+
+Three bigger repairs:
 
 | Too complicated | Simple |
 |---|---|

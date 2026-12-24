@@ -24,6 +24,12 @@ The simplest visual joke there is. Start close, on a face and a voice that make 
 
 The person never notices. If they do, the joke is over.
 
+## The frame is part of the joke
+- **Show the truth from only one angle.** From behind, a man at the ship's rail heaves as if he's sick. He turns round, and he's caught a fish. That's Chaplin, a hundred years ago, and it still works.
+- **What the camera can't see, the characters can't see either.** Anything can be standing just outside the picture.
+- **Two things in one frame** beat a cut. The proud man and the thing behind him, both visible, and he's the only one who doesn't know.
+- **The good deed at the wrong time.** Two enemies stop, help each other with something ordinary, are proud of it, and then remember.
+
 ## One gag, one idea
 Someone who looks at the screen for three seconds should get it. One person wants one thing, one thing goes wrong, and we see their face. If you need a second object, a second character or a second reveal, you have two gags. Keep the better one.
 > A man holds the door for a woman who is still far away. She starts running. She thanks him, out of breath, and goes in. He walks off. She comes back out. It wasn't her door.

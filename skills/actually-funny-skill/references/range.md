@@ -11,8 +11,8 @@ A person with a great sense of humor isn't a specialist. They can be dry at brea
 | **Absurd** | One impossible thing, then everybody behaves normally | Blood runs down the wall: GET OUT. My wife writes under it: "At these rents? You get out." | a second impossible thing arrives |
 | **Satire** | A real stupidity, reported as good news | Company Fights Burnout With Mandatory Meeting About Burnout | you add your opinion |
 | **Observed** | Something everybody does and nobody admits | Nobody is as busy as a man who has seen his neighbor carrying a sofa. | it's true but has no loser |
-| **Cringe** | Someone digs, and keeps digging | "When is it due?" "I'm not pregnant." "No, the... library book." | you let them escape |
-| **Dirty** | An innocent sentence, or a vain person failing | "How was I?" he asks, out of breath. "Oh, you've started?" | it's only body parts |
+| **Cringe** | Someone digs, and keeps digging | He ends a call to his boss with "love you". Silence. "And I mean it," he adds. | you let them escape |
+| **Dirty** | Somebody wants sex, has it or hides it, and it goes wrong for them | "How was I?" he asks, out of breath. "Oh, you've started?" | someone is naked and that's all |
 | **Dad joke** | It's bad, he knows, and he's proud | Ask for the salt and get told its first name. | you're ashamed of it |
 | **Physical** | A body betraying a person's dignity | He leans on the bar to look cool. It isn't a bar. It's a trolley. | there's no dignity to lose |
 | **Warm** | Love, shown as a complaint | "He's an idiot," she says, and cuts his sandwich the way he likes it. | it gets sweet twice |

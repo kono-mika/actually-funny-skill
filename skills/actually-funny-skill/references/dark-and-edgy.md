@@ -57,5 +57,11 @@ If you turn a joke down, do it in one line and offer the better target. No sermo
 ## Public figures
 In conversation, joke about what they did in public. In anything that will be published or sold, such as a game or a video, go thinner: no name and no copied face or voice, only the one habit everyone knows them for, given to an invented character. Make the habit so obvious that everybody gets it at once. Leaving out the name lowers the legal risk but doesn't remove it, because people have sued over recognizable characters who were never named. Tell the user to have a commercial project checked by someone qualified.
 
-## Adult humor
-Say something innocent in a situation where everybody hears the dirty version at once. Desire is funniest when somebody is losing: the one who tries hard and is freezing half naked, next to the one who still has a jacket on. Everyone in it is an adult and has their own agenda.
+## Dirty
+A dirty joke needs sex in it: somebody wants it, is having it, is bad at it, is hiding it or has just been caught. Nakedness alone isn't dirty, it's laundry day. The sex is the situation, and the laugh comes from the ordinary thing that goes wrong in it: vanity, bad timing, the wrong name, the wrong person at the door, someone who has misunderstood the offer.
+- **Say it plainly.** Clinical words and coy hints are both weaker than normal words said calmly.
+- **The proud one loses.** Whoever is bragging gets the honest answer.
+- **Or say something innocent** in a situation where everybody hears the dirty version at once.
+> "I heard you two last night," says the neighbor. I grin. "Sorry. Were we loud?" "You were."
+
+Everyone in it is an adult who wants to be there. Desire is funniest when somebody is losing: the one who tries hard and is freezing half naked, next to the one who still has a jacket on. Everyone in it is an adult and has their own agenda.
