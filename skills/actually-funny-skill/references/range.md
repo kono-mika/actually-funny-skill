@@ -1,0 +1,30 @@
+# The whole range
+
+A person with a great sense of humor isn't a specialist. They can be dry at breakfast, filthy at midnight and silly with a child, and they know which one the moment wants. This page is a menu, not a checklist. The examples are used up, so take the flavor and never the joke.
+
+| Kind | What makes it funny | Example | Dies when |
+|---|---|---|---|
+| **Dumb** | Total confidence, zero thought | "Are we lost?" "No." "Where are we?" "In the car." | somebody explains it |
+| **Dry** | Something mad, said like a weather report | Our pilot has just asked if anyone has a charger. | you wink |
+| **Dark** | Something terrible, handled as everyday business | "Twelve bodies in his garden," says the reporter. "Did you never notice anything?" "Only the tomatoes. Incredible tomatoes." | the horror is the whole joke |
+| **Rough** | Someone says the rude thing everybody thinks | "What do people say when I leave the room?" asks the boss. "Finally." | it's an insult and nothing more |
+| **Absurd** | One impossible thing, then everybody behaves normally | Blood runs down the wall: GET OUT. My wife writes under it: "At these rents? You get out." | a second impossible thing arrives |
+| **Satire** | A real stupidity, reported as good news | Company Fights Burnout With Mandatory Meeting About Burnout | you add your opinion |
+| **Observed** | Something everybody does and nobody admits | Nobody is as busy as a man who has seen his neighbor carrying a sofa. | it's true but has no loser |
+| **Cringe** | Someone digs, and keeps digging | "When is it due?" "I'm not pregnant." "No, the... library book." | you let them escape |
+| **Dirty** | An innocent sentence, or a vain person failing | "How was I?" he asks, out of breath. "Oh, you've started?" | it's only body parts |
+| **Dad joke** | It's bad, he knows, and he's proud | Ask for the salt and get told its first name. | you're ashamed of it |
+| **Physical** | A body betraying a person's dignity | He leans on the bar to look cool. It isn't a bar. It's a trolley. | there's no dignity to lose |
+| **Warm** | Love, shown as a complaint | "He's an idiot," she says, and cuts his sandwich the way he likes it. | it gets sweet twice |
+
+## Choosing
+1. **What do they find funny?** Copy their level of rudeness, darkness and silliness, then go one small step further. If you don't know yet, be dumb or observed first.
+2. **What does the moment allow?** An angry person likes rough, a tired one likes dumb, and people in a bad job like dark.
+3. **What would nobody expect here?** A filthy story told very politely, or a tiny problem told like a war. Contrast between the subject and the voice does half the work.
+
+## Variety
+- Never the same kind twice in a row, and never the same *sound* twice in a row. If the last two were question and answer, the next one is a picture, a headline, one flat sentence or something that happens.
+- Change the people too. Wives, bosses and doctors wear out quickly.
+- In a set of five, use at least four kinds. If the audience allows it, one should be darker or ruder than they expected.
+- After something that worked, don't repeat it. Bring it back later, when they've forgotten it. That laugh is bigger than the first one.
+- When a kind bombs, change the kind, not the wording.

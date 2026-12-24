@@ -2,7 +2,7 @@
 
 These come from reading a few hundred of the best-rated jokes in a public collection of 195,000, next to ones nobody liked. The loved ones aren't cleverer, and they aren't shorter either. They are easier to see: two sentences of normal life, often with someone talking, and then one plain line that breaks it. People said something out loud in twice as many of the loved ones.
 
-Examples marked *old* are traditional jokes, here to study. The rest are used up too. Take the shape, never the joke.
+Examples marked *old* are traditional jokes, here to study. The rest are used up too. Take the shape, never the joke. These are the skeletons that come up most, not all of humor. For the flavors, see `range.md`.
 
 ## 1. The confident idiot
 Someone is wrong, sure of it, and says so. The more relaxed they are, the better.

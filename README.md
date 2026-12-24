@@ -30,9 +30,10 @@ Ask for something funny, say "roast me" and hand over some facts, or say "funny 
 ## What's inside
 
 - `SKILL.md`: the method and the first-read test
+- `references/range.md`: twelve kinds of humor, from dad jokes to dark, and how to choose
 - `references/shapes.md`: six shapes of joke that work, and how to repair one that doesn't
 - `references/formats.md`: roasts, toasts, headlines, sketches, work messages
-- `references/dark-and-edgy.md`: where to aim when the subject hurts
+- `references/dark-and-edgy.md`: dark and rough jokes, and where to aim them
 - `references/everyday-and-screen.md`: banter, teasing, real-life stories, films and talks
 - `references/physical-and-timing.md`: jokes you see or hear, from camera reveals to small movements
 - `references/characters-and-games.md`: comic characters and game lines
@@ -46,6 +47,10 @@ Taste differs, and AI is a poor judge of what people find funny. The skill can't
 
 - [A public joke collection](https://github.com/taivop/joke-dataset): what the best-rated jokes have in common
 - [Inside Jokes](https://www.erichorvitz.com/phumor.pdf): in cartoon captions, simpler wording and a late punchline did better
+- [Funny How](https://funnyhow.substack.com/p/anthony-jeselnik-and-how-to-get-away): why the surprise makes a dark joke work, not the offense
+- [How absurd comedy works](https://www.cheekymonkeycomedy.com/?p=2606): sensible people inside a mad premise
+- [How to Write a Roast](https://joetoplyn.com/how-to-write-a-roast/): building a roast from what people already know
+- [Where The Onion's ideas come from](https://zurb.com/blog/where-ideas-come-from-the-onion): 600 headlines written for 16 used
 - [A Robot Walks into a Bar](https://arxiv.org/abs/2405.20956): comedians on why AI comedy is bland
 - [ChatGPT is fun, but it is not funny!](https://arxiv.org/abs/2306.04563): how often one model repeated the same jokes
 - [Humor Mechanics](https://arxiv.org/abs/2405.07280): listing associations first makes jokes less familiar

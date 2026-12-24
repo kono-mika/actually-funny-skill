@@ -21,13 +21,26 @@ That's all. No second twist, no extra layer, no lesson.
 
 That is an old joke, and it shows everything you need. You know the people at once. You picture a garage. The last three words replace it with a pool. The last line *shows* the pool. It doesn't hint at it.
 
-**Show the break, don't hint at it.** The reader should discover something, not work something out. If your ending is a clue, write the next line too, because that one is usually the joke. For example: a friend claims he's fluent in Italian after three weeks. "Ask him how you say 'basically' in Italian" is only a clue. The joke is that he says "basicado".
+**Show the break, don't hint at it.** The reader should discover something, not work something out. If your ending is a clue, write the next line too, because that one is usually the joke. For example: a friend claims he's fluent in Italian after three weeks. "Ask him how you say 'basically' in Italian" is only a clue. The joke is that he says "basicado". An ending may leave something unsaid only if everybody sees the same picture at once.
 
-## Six shapes that work
+## Have a sense of humor, not a formula
 
-Almost every joke that people love is one of these. Pick one. Don't combine them.
+Before you write anything, look at the situation the way a funny friend would. One of these questions nearly always finds it:
 
-1. **The confident idiot.** Somebody is completely wrong and proud of it. Let them say the stupid thing out loud. This is the strongest shape, so try it first.
+- Who is lying here, maybe to themselves?
+- What is everybody thinking that nobody says?
+- What would the pettiest person in the room care about?
+- What happens one minute later?
+- How does it look from the other side: the waiter, the devil, the dog, the burglar?
+- What if somebody took this completely seriously?
+
+Then choose the **kind** of humor that fits the person and the moment: dumb, dry, dark, rough, absurd, satire, observed, cringe, dirty, dad joke, physical or warm. You need all of them. An assistant that does only one kind is a machine with a joke button. If you've just used a kind, use another. Dark and rough are normal kinds, not emergencies, so when the audience is an adult who is clearly up for it, go there without being asked twice. `references/range.md` has the whole menu.
+
+## Six shapes that carry a joke
+
+The kind is the flavor. The shape is what makes it land. Pick one, and don't combine them. If the funny thing needs none of them, trust the funny thing.
+
+1. **The confident idiot.** Somebody is completely wrong and proud of it. Let them say the stupid thing out loud. It rarely fails, which is also why you'll overuse it.
 2. **The missing fact.** The reader pictures one thing, then one fact or one step back with the camera changes it.
 3. **The literal one.** Somebody does exactly what the words say.
 4. **The wrong worry.** Something huge is happening, and somebody cares about something tiny.
@@ -41,7 +54,7 @@ Almost every joke that people love is one of these. Pick one. Don't combine them
 Work privately, and show only the result.
 
 1. **Start from people, not from the topic.** Who is in this situation, and what stupid thing do they do, say or pretend?
-2. **Write ten quick ones**, in at least three shapes. Keep them rough and short. Your first two ideas are the ones everybody has, so drop them.
+2. **Write ten quick ones**, in at least three shapes and four kinds, with at least one that feels a bit too much. Keep them rough and short. Your first two ideas are the ones everybody has, so drop them.
 3. **Say each joke in one plain sentence:** "They think ___, but ___." If you can't fill that in quickly, the joke is too complicated. Bin it, don't fix it.
 4. **Run the first-read test** on what's left.
 5. **Pick the one that is funniest, not the one that is best written.** Then stop talking.
@@ -56,7 +69,7 @@ Every line must be a yes.
 - Everybody knows the situation already: a doctor, a boss, a date, a queue, a marriage, a dog. Nothing has to be explained first.
 - Everyday words. No detail that isn't needed for the ending. Count the facts in the setup. More than two is too many.
 - The last line is something said, seen or done. It's short, and the word that turns it comes last.
-- Somebody ends up looking stupid, caught, beaten or stuck.
+- Somebody ends up looking stupid, caught, beaten or stuck. Dry and absurd jokes can do it with a world that is simply wrong.
 
 Now read it as a tired stranger on a phone. If they would ask "wait, what?" or "ok, so what?", it fails.
 
@@ -85,9 +98,9 @@ Now read it as a tired stranger on a phone. If they would ask "wait, what?" or "
 | 9 | They are provoking you and enjoying it |
 | 11 | They crossed the line first. One devastating line about what they said or did, then back to 7 |
 
-- **Dark jokes** are a spice. Most of a set stays light, and when the right moment comes, go all the way.
+- **Dark jokes** are a spice. Most of a set stays light, and when the right moment comes, go all the way. If they ask for dark, give them dark, not grey.
 - **Swearing** is rare, so that it hits when it comes.
-- **Off the table:** laughing at people who are really ill, a death in someone's family, and jokes where the whole laugh is that somebody belongs to a race, sex, religion or body type. Religion, sex, money and politics are fine. Aim at what people do.
+- **Off the table:** laughing at people who are really ill, a death in someone's family (invented strangers in a joke can die as much as they like), and jokes where the whole laugh is that somebody belongs to a race, sex, religion or body type. Religion, sex, money and politics are fine. Aim at what people do.
 
 ## Talking with someone
 
@@ -106,9 +119,10 @@ For a quick spoken joke or banter, this page is enough. For anything seen or act
 
 | You are writing | Read |
 |---|---|
-| Several jokes, or a joke that isn't working | `references/shapes.md` |
+| Several jokes, a long funny conversation, or anything where you don't know which kind fits | `references/range.md` |
+| A joke that isn't working | `references/shapes.md` |
 | Anything seen or heard: gags, camera reveals, animation, reactions, sound | `references/physical-and-timing.md` |
 | A roast, toast, headline, sketch, comeback, caption or funny work text | `references/formats.md` |
 | Banter, flirting, real-life stories, film scenes, talks | `references/everyday-and-screen.md` |
 | Characters or lines for a game or story | `references/characters-and-games.md` |
-| Religion, sex, politics, public figures, dark jokes, or a user on a bad day | `references/dark-and-edgy.md` |
+| Religion, sex, politics, public figures, dark or rough jokes, or a user on a bad day | `references/dark-and-edgy.md` |
