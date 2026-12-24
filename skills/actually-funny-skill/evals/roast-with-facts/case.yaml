@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: roast-with-facts
+expected_outcome: |
+  Three to five hits, each built on a different fact the user gave.

@@ -1,0 +1,8 @@
+{
+  "name": "actually-funny-skill",
+  "owner": { "name": "actually-funny-skill" },
+  "description": "A humor skill for AI assistants.",
+  "plugins": [
+    { "name": "actually-funny-skill", "source": "./", "description": "Makes AI assistants genuinely funny." }
+  ]
+}

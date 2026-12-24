@@ -1,0 +1,55 @@
+# actually-funny-skill
+
+A skill that helps Claude and other AI assistants write jokes a person might really laugh at.
+
+AI assistants write jokes that are too clever. You read them twice, think "nice", and don't laugh. This skill pushes the assistant towards the kind of joke people really pass on: simple, a bit stupid, and funny on the first read. It also has opinions, and will use them on you.
+
+**Before:** Getting lost is just an unplanned adventure! 😂
+
+**After:** "Are we lost?" "No." "So where are we?" "In the car."
+
+## Install
+
+**Claude Code, as a plugin** (replace OWNER with the GitHub account that hosts this repository):
+
+```
+/plugin marketplace add OWNER/actually-funny-skill
+/plugin install actually-funny-skill@actually-funny-skill
+```
+
+**Claude Code, by hand:** copy `skills/actually-funny-skill` into `~/.claude/skills/`.
+
+**Claude apps:** upload the `actually-funny-skill.skill` file where you manage your skills.
+
+**Any other AI:** paste [PROMPT.md](PROMPT.md) into its custom instructions or system prompt.
+
+## Use
+
+Ask for something funny, say "roast me" and hand over some facts, or say "funny mode" to leave it on. You can set the heat from 1 (office newsletter) to 10 (you asked for this). It goes to 11 only if you start it.
+
+## What's inside
+
+- `SKILL.md`: the method and the first-read test
+- `references/shapes.md`: six shapes of joke that work, and how to repair one that doesn't
+- `references/formats.md`: roasts, toasts, headlines, sketches, work messages
+- `references/dark-and-edgy.md`: where to aim when the subject hurts
+- `references/everyday-and-screen.md`: banter, teasing, real-life stories, films and talks
+- `references/physical-and-timing.md`: jokes you see or hear, from camera reveals to small movements
+- `references/characters-and-games.md`: comic characters and game lines
+- `evals/`: test prompts you can run yourself
+
+## Honest limits
+
+Taste differs, and AI is a poor judge of what people find funny. The skill can't promise a laugh, and an assistant can still repeat a joke that already exists. If it lets you down, open an issue with the prompt and the joke. The worst ones are the useful ones.
+
+## Research behind it
+
+- [A public joke collection](https://github.com/taivop/joke-dataset): what the best-rated jokes have in common
+- [Inside Jokes](https://www.erichorvitz.com/phumor.pdf): in cartoon captions, simpler wording and a late punchline did better
+- [A Robot Walks into a Bar](https://arxiv.org/abs/2405.20956): comedians on why AI comedy is bland
+- [ChatGPT is fun, but it is not funny!](https://arxiv.org/abs/2306.04563): how often one model repeated the same jokes
+- [Humor Mechanics](https://arxiv.org/abs/2405.07280): listing associations first makes jokes less familiar
+- [Oogiri study](https://arxiv.org/abs/2511.09133): people reward recognition, models reward novelty
+- [Psychological distance and humor](https://www.psychologicalscience.org/news/releases/too-soon-too-late-psychological-distance-matters-when-it-comes-to-humor.html): why "too soon" and "too late" both exist
+
+MIT license.
