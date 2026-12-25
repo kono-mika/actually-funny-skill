@@ -73,7 +73,7 @@ Taste differs, and AI is a poor judge of what people find funny. The skill can't
 
 ## Privacy and help
 
-The skill is only text. It runs no code, connects to nothing, and collects or stores no data. If something doesn't work, or a joke goes too far, [open an issue](https://github.com/kono-mika/actually-funny-skill/issues).
+The skill is only text. It runs no code, connects to nothing, and collects or stores no data. The [privacy policy](PRIVACY.md) says the same in a few more words. If something doesn't work, or a joke goes too far, [open an issue](https://github.com/kono-mika/actually-funny-skill/issues).
 
 ## Research behind it
 
