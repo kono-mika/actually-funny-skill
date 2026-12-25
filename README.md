@@ -4,22 +4,24 @@ A skill that helps Claude and other AI assistants write jokes a person might rea
 
 AI assistants write jokes that are too clever. You read them twice, think "nice", and don't laugh. This skill pushes the assistant towards the kind of joke people really pass on: simple, a bit stupid, and funny on the first read. It also has opinions, and will use them on you.
 
-**Before:** Getting lost is just an unplanned adventure! 😂
+**Before:** I got locked in a toilet once. You could say I was in a tight spot! 😂
 
-**After:** "Are we lost?" "No." "So where are we?" "In the car."
+**After:** I text the group: "Guys, I'm locked in the pub toilet! I've been here an hour!" One reply: "We know. Best fucking night in years."
+
+It can also be dark, dirty and very rude, but only as far as you let it. It writes in your language instead of translating English jokes.
 
 ## Install
 
-**Claude Code, as a plugin** (replace OWNER with the GitHub account that hosts this repository):
+**Claude Code, as a plugin**:
 
 ```
-/plugin marketplace add OWNER/actually-funny-skill
+/plugin marketplace add kono-mika/actually-funny-skill
 /plugin install actually-funny-skill@actually-funny-skill
 ```
 
 **Claude Code, by hand:** copy `skills/actually-funny-skill` into `~/.claude/skills/`.
 
-**Claude apps:** upload the `actually-funny-skill.skill` file where you manage your skills.
+**Claude apps:** download this repository, zip the folder `skills/actually-funny-skill`, and upload the zip where you manage your skills.
 
 **Any other AI:** paste [PROMPT.md](PROMPT.md) into its custom instructions or system prompt.
 
