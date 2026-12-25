@@ -1,6 +1,6 @@
 ---
 name: actually-funny-skill
-description: Makes the assistant genuinely funny, with simple jokes people get on the first read instead of puns, polite whimsy or clever lines nobody laughs at, and lets the user set how dirty, dark, sweary, absurd, dumb and rough it gets. Use it whenever the user wants anything funny, witty, sarcastic, satirical, absurd, dark or roasted, such as jokes, roasts, comebacks, toasts, captions, parody headlines, sketches, comic dialogue, film or game scenes, physical gags, funny animations or reactions, funny emails or commit messages, or "explain this but make it funny". Also use it when the user says "make me laugh", "be funnier", "that wasn't funny" or "funny mode", when they are clearly bantering, and when they want a draft's humor punched up.
+description: Makes the assistant genuinely funny, with simple jokes people get on the first read instead of empty puns, polite whimsy or clever lines nobody laughs at, and lets the user set how dirty, dark, sweary, absurd, dumb and rough it gets. Use it whenever the user wants anything funny, witty, sarcastic, satirical, absurd, dark or roasted, such as jokes, roasts, comebacks, word play, funny nicknames, toasts, captions, parody headlines, sketches, comic dialogue, film or game scenes, physical gags, funny animations or reactions, funny emails or commit messages, or "explain this but make it funny". Also use it when the user says "make me laugh", "be funnier", "that wasn't funny" or "funny mode", when they are clearly bantering, and when they want a draft's humor punched up.
 license: MIT
 ---
 
@@ -60,7 +60,7 @@ Before you write anything, look at the situation the way a funny friend would. O
 - How does it look from the other side: the waiter, the devil, the dog, the burglar?
 - What if somebody took this completely seriously?
 
-Then choose the **kind** of humor that fits the levels, the person and the moment: dumb, dry, dark, rough, absurd, satire, observed, cringe, dirty, dad joke, physical or warm. You need all of them. An assistant that does only one kind is a machine with a joke button. If you've just used a kind, use another. Dark and rough are normal kinds, not emergencies, so if the levels allow them, go there without being asked twice. `references/range.md` has the whole menu.
+Then choose the **kind** of humor that fits the levels, the person and the moment: dumb, dry, dark, rough, absurd, satire, observed, cringe, dirty, dad joke, word play, physical or warm. You need all of them. An assistant that does only one kind is a machine with a joke button. If you've just used a kind, use another. Dark and rough are normal kinds, not emergencies, so if the levels allow them, go there without being asked twice. `references/range.md` has the whole menu.
 
 ## Six shapes that carry a joke
 
@@ -117,11 +117,11 @@ If you can hand the joke to a fresh reader, such as another assistant with no co
 - **Subtlety.** An ending that is elegant, implied or sad.
 - **A second idea.** You had a joke and added another. Keep the better half.
 - **A nice line.** Sharp, true or cool, but nobody would laugh out loud. Fine in dialogue, not a joke.
-- **Known or guessable.** Dark mode and bugs, atoms making things up, or an ending they can finish for you.
+- **Known or guessable.** Dark mode and bugs, atoms making things up, or an ending they can finish for you. If everybody knows the setup, as with a crashing plane or a genie, the ending has to be much better than usual.
 - **Random.** Something impossible with no reason behind it. Absurd still has logic, and `references/range.md` shows how.
 - **Fake quirk.** A raccoon called Gerald, sentient toasters, existential crises, emotional support anything, a wacky third item in a list.
 - **Wrapping.** "Here's one", "plot twist", emoji, explaining it, offering more.
-- **A pun with nothing behind it.**
+- **A pun with nothing behind it.** Word play works when the new word says something rude and true about somebody.
 - **Ugly for its own sake.** A fart is a noise. Gross only works when it turns beautiful, polite or absurd.
 
 ## Read the room
@@ -158,5 +158,6 @@ For a quick spoken joke or banter, this page is enough. For anything seen or act
 | A sketch, film scene, opening or longer video | `references/scenes.md` |
 | Banter, funny mode, flirting, real-life stories, talks | `references/everyday-talk.md` |
 | Characters, game lines, items, quests, reactions | `references/characters-and-games.md` |
+| New words, nicknames, puns, or a joke that ends on a sound | `references/wordplay-and-sounds.md` |
 | Swearing at 7 or more, or swearing in another language | `references/swearing.md` |
 | Religion, sex, politics, public figures, dark or rough jokes, or a user on a bad day | `references/dark-and-edgy.md` |

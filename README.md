@@ -47,9 +47,10 @@ You can change any of them later, for example "darker" or "swearing 8". When the
 
 - `SKILL.md`: the method and the first-read test
 - `references/levels.md`: what each level means, from 0 to 10
-- `references/range.md`: twelve kinds of humor, from dad jokes to dark, and how to choose
+- `references/range.md`: thirteen kinds of humor, from dad jokes to dark, and how to choose
 - `references/shapes.md`: six shapes of joke that work, and how to repair one that doesn't
 - `references/formats.md`: roasts, toasts, headlines, work messages, posts and web pages
+- `references/wordplay-and-sounds.md`: invented words, nicknames and jokes that end on a noise
 - `references/swearing.md`: how to swear well, in several languages
 - `references/scenes.md`: sketches, film scenes, openings and longer videos
 - `references/dark-and-edgy.md`: dark and rough jokes, and where to aim them
@@ -74,6 +75,8 @@ Taste differs, and AI is a poor judge of what people find funny. The skill can't
 - [Humor at work](https://knowledge.wharton.upenn.edu/article/using-humor-in-the-office-when-it-works-when-it-backfires/): when a joke helps and when it backfires
 - [Writing West of Loathing](https://gamedeveloper.com/design/writing-comedic-games-the-i-west-of-loathing-i-way): lessons from a comedy game
 - [Tips from sketch writers](https://www.finaldraft.com/blog/10-sketch-writing-tips-on-writing-from-sketch-masters): one idea that keeps climbing
+- [Funny word pairs](https://www.gwern.net/doc/psychology/novelty/2022-siew.pdf): words that sound alike and mean very different things get the most laughs
+- [What makes a word funny](https://www.gwern.net/doc/psychology/novelty/2019-westbury.pdf): rare letters, odd sounds and insults
 - [A Robot Walks into a Bar](https://arxiv.org/abs/2405.20956): comedians on why AI comedy is bland
 - [ChatGPT is fun, but it is not funny!](https://arxiv.org/abs/2306.04563): how often one model repeated the same jokes
 - [Humor Mechanics](https://arxiv.org/abs/2405.07280): listing associations first makes jokes less familiar
