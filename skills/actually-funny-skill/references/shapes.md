@@ -67,7 +67,7 @@ The weak one wins with one line.
 
 | They have to work it out | They get it |
 |---|---|
-| "Faster!" she moans. "You like that?" "I'm parked till nine." | "Faster!" she moans. "You like that?" "No. I've parked badly." |
+| "Talk dirty to me," she whispers. "Laundry day is Sunday." | "Talk dirty to me," she whispers. "I haven't washed these sheets since May." |
 | My friends sit me down, very serious. "Is this about the drinking?" "No. It's about the guitar." | "Is this about the drinking?" "No, keep drinking. Stop singing." |
 
 Three bigger repairs:

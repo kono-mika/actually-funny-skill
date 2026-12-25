@@ -8,9 +8,17 @@ AI assistants write jokes that are too clever. You read them twice, think "nice"
 
 **After:** I text the group: "Guys, I'm locked in the pub toilet! I've been here an hour!" One reply: "We know. Best fucking night in years."
 
-It can also be dark, dirty and very rude, but only as far as you let it. It writes in your language instead of translating English jokes.
+It can also be dark, cheeky and very rude, but only as far as you let it. It writes in your language instead of translating English jokes.
+
+## Two editions
+
+This is the edition for Claude's plugin directory. Its dirty jokes hint and never describe. Everything else is the same as in the [full version on GitHub](https://github.com/kono-mika/actually-funny-skill), where dirty jokes can go further.
 
 ## Install
+
+**This edition:** find `actually-funny-skill` in Claude's plugin directory and install it there.
+
+**The full version:** the ways below all install the edition from GitHub.
 
 **Claude Code, as a plugin**:
 
@@ -31,7 +39,7 @@ Ask for something funny, say "roast me" and hand over some facts, or say "funny 
 
 | Level | Default | |
 |---|---|---|
-| Dirty | 3 | |
+| Dirty | 3 | Hints only, even at 10 |
 | Dark | 4 | |
 | Swearing | 2 | At 10, every joke swears and the swearing is the joke |
 | Absurd | 4 | |

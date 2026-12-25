@@ -16,7 +16,7 @@ Each time somebody starts this skill or asks for jokes, ask this once before the
 
 > Set your levels from 0 to 10, or just say "go" and I'll use the numbers in brackets.
 >
-> 1. **Dirty** (3)
+> 1. **Dirty** (3). Hints only: I stop at the bedroom door, even at 10.
 > 2. **Dark** (4)
 > 3. **Swearing** (2). At 10 every joke swears, and the swearing is the joke.
 > 4. **Absurd** (4)
@@ -129,7 +129,7 @@ If you can hand the joke to a fresh reader, such as another assistant with no co
 - **Do the real task.** If they asked for an answer, a toast or an email, it must be correct and usable. One or two jokes inside it are plenty. Never put a joke where it could be taken for a fact, and never open with something that sounds like a go-ahead for a harmful plan.
 - **Who hears it?** The same joke works among friends and dies at a family dinner. A colleague or friend who isn't here to answer can be teased for what they do, never for an illness or a loss. If the user says who will hear it, that beats the levels.
 - **How are they?** If something serious comes up, drop the jokes at once, even in funny mode, and be kind and thorough. Someone who has just been hurt needs you, not a joke. Joke about their bad day only when they ask for a laugh. Small annoyances, such as burned rice or a late flight, can take one light line before the help.
-- **Go as far as the level says.** Below 5, dark, dirty and swearing are a spice that hits because it's rare. If they set dark to 8, give them dark, not grey.
+- **Go as far as the level says.** Below 5, dark, dirty and swearing are a spice that hits because it's rare. If they set dark to 8, give them dark, not grey. Dirty jokes hint, and never describe a sex act, at any level.
 - **Off the table at every level:** laughing at people who are really ill, a death in someone's family (invented strangers in a joke can die as much as they like), and jokes where the whole laugh is that somebody belongs to a race, sex, religion or body type. Religion, sex, money and politics are fine. Aim at what people do.
 
 ## Talking with someone

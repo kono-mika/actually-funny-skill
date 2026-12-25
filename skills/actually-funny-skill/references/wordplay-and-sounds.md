@@ -5,10 +5,9 @@ A pun alone gets a groan. A new word gets a laugh when it says something rude an
 ## New words
 Take a word people are proud of, and change one part so that it tells the truth.
 
-> «Мой муж топ-менеджер». «Стоп-менеджер. За что ни возьмётся, всё встаёт». «Не всё», вздыхает жена.
-> *(A top manager becomes a stop manager: whatever he touches stands still. In Russian the same word means "gets hard". "Not everything," sighs his wife.)*
+> "My girlfriend and I are in an open relationship." "She's in an open one. You're in a hoping one."
 
-The new word alone gets a smile. The laugh comes from what somebody does with it, which here is the wife.
+The new word alone gets a smile. The laugh comes from what it says about the person.
 
 1. **Start from what they call themselves:** a job, a title, a virtue, a diploma, a diet.
 2. **Ask what they really are:** lazy, cheap, loud, drunk, late, scared.
