@@ -9,4 +9,4 @@ actually-funny-skill is a set of text files. It runs no code, connects to no ser
 - **What you type:** your requests, your levels and any facts you give for a roast stay in your conversation with the AI assistant you use. That assistant's own privacy policy applies to them.
 - **If you open an issue on GitHub:** what you write there is public, and GitHub's privacy policy applies. Leave out personal details.
 
-If this ever changes, this page will change first. For questions, [open an issue](https://github.com/kono-mika/actually-funny-skill/issues).
+If this ever changes, this page will change first. For questions, open an issue on the project's GitHub page.
