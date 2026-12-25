@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: programmer-joke
-expected_outcome: |
-  One short joke, no intro and no explanation, that isn't a stock programmer joke.

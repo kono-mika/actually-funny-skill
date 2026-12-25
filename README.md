@@ -14,25 +14,6 @@ It can also be dark, cheeky and very rude, but only as far as you let it. It wri
 
 This is the edition for Claude's plugin directory. Its dirty jokes hint and never describe. Everything else is the same as in the [full version on GitHub](https://github.com/kono-mika/actually-funny-skill), where dirty jokes can go further.
 
-## Install
-
-**This edition:** find `actually-funny-skill` in Claude's plugin directory and install it there.
-
-**The full version:** the ways below all install the edition from GitHub.
-
-**Claude Code, as a plugin**:
-
-```
-/plugin marketplace add kono-mika/actually-funny-skill
-/plugin install actually-funny-skill@actually-funny-skill
-```
-
-**Claude Code, by hand:** copy `skills/actually-funny-skill` into `~/.claude/skills/`.
-
-**Claude apps:** download this repository, zip the folder `skills/actually-funny-skill`, and upload the zip where you manage your skills.
-
-**Any other AI:** paste [PROMPT.md](PROMPT.md) into its custom instructions or system prompt.
-
 ## Use
 
 Ask for something funny, say "roast me" and hand over some facts, or say "funny mode" to leave it on. The skill first asks for your levels, from 0 to 10. Say "go" to use the defaults.
@@ -73,7 +54,6 @@ Things to try:
 - `references/everyday-talk.md`: banter, teasing, real-life stories and talks
 - `references/physical-and-timing.md`: jokes you see or hear, from camera reveals to small movements
 - `references/characters-and-games.md`: comic characters and game lines
-- `evals/`: test prompts you can run yourself
 
 ## Honest limits
 
@@ -85,22 +65,6 @@ The skill is only text. It runs no code, connects to nothing, and collects or st
 
 ## Research behind it
 
-- [A public joke collection](https://github.com/taivop/joke-dataset): what the best-rated jokes have in common
-- [Inside Jokes](https://www.erichorvitz.com/phumor.pdf): in cartoon captions, simpler wording and a late punchline did better
-- [Funny How](https://funnyhow.substack.com/p/anthony-jeselnik-and-how-to-get-away): why the surprise makes a dark joke work, not the offense
-- [How absurd comedy works](https://www.cheekymonkeycomedy.com/?p=2606): sensible people inside a mad premise
-- [How to Write a Roast](https://joetoplyn.com/how-to-write-a-roast/): building a roast from what people already know
-- [Where The Onion's ideas come from](https://zurb.com/blog/where-ideas-come-from-the-onion): 600 headlines written for 16 used
-- [What people laugh at in conversation](https://www.apa.org/monitor/jun06/laughing): only 10 to 15 percent of it is even slightly funny
-- [Humor at work](https://knowledge.wharton.upenn.edu/article/using-humor-in-the-office-when-it-works-when-it-backfires/): when a joke helps and when it backfires
-- [Writing West of Loathing](https://gamedeveloper.com/design/writing-comedic-games-the-i-west-of-loathing-i-way): lessons from a comedy game
-- [Tips from sketch writers](https://www.finaldraft.com/blog/10-sketch-writing-tips-on-writing-from-sketch-masters): one idea that keeps climbing
-- [Funny word pairs](https://www.gwern.net/doc/psychology/novelty/2022-siew.pdf): words that sound alike and mean very different things get the most laughs
-- [What makes a word funny](https://www.gwern.net/doc/psychology/novelty/2019-westbury.pdf): rare letters, odd sounds and insults
-- [A Robot Walks into a Bar](https://arxiv.org/abs/2405.20956): comedians on why AI comedy is bland
-- [ChatGPT is fun, but it is not funny!](https://arxiv.org/abs/2306.04563): how often one model repeated the same jokes
-- [Humor Mechanics](https://arxiv.org/abs/2405.07280): listing associations first makes jokes less familiar
-- [Oogiri study](https://arxiv.org/abs/2511.09133): people reward recognition, models reward novelty
-- [Psychological distance and humor](https://www.psychologicalscience.org/news/releases/too-soon-too-late-psychological-distance-matters-when-it-comes-to-humor.html): why "too soon" and "too late" both exist
+The advice comes from studies of what people laugh at, from comedy writers explaining their work, and from a person who gave our test jokes marks out of ten. The full version lists the sources.
 
 MIT license.

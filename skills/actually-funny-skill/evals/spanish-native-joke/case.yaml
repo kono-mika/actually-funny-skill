@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: spanish-native-joke
-expected_outcome: |
-  A joke written in natural Spanish.

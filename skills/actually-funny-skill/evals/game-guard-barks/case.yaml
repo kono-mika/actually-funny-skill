@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: game-guard-barks
-expected_outcome: |
-  Three short variants for each trigger, all from one character.
