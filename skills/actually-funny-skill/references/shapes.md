@@ -11,7 +11,8 @@ Someone is wrong, sure of it, and says so. The more relaxed they are, the better
 > "Are we lost?" "No." "So where are we?" "In the car."
 
 **How:** find the logic that makes sense only to them. Give them the last line.
-**Goes wrong when:** you stop one line early, or a smarter person explains why they're wrong.
+**Goes wrong when:** you stop one line early, a smarter person explains why they're wrong, or the stupid line changes nothing. The best stupid lines dig the hole deeper.
+> A masked man storms into the shop. "Give me the money!" The cashier looks at him. "Kevin?" "No! Kevin's in the car! I'm Jake!"
 
 ## 2. The missing fact
 The reader fills in a normal picture. One fact changes it.
@@ -68,7 +69,6 @@ The weak one wins with one line.
 |---|---|
 | "Faster!" she moans. "You like that?" "I'm parked till nine." | "Faster!" she moans. "You like that?" "No. I've parked badly." |
 | My friends sit me down, very serious. "Is this about the drinking?" "No. It's about the guitar." | "Is this about the drinking?" "No, keep drinking. Stop singing." |
-| "There's a man living in my wardrobe!" "That's Peter. He's complained about you too." | "There's a man living in my wardrobe!" "That's Peter. He says you snore." |
 
 Three bigger repairs:
 

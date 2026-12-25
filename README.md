@@ -25,11 +25,26 @@ AI assistants write jokes that are too clever. You read them twice, think "nice"
 
 ## Use
 
-Ask for something funny, say "roast me" and hand over some facts, or say "funny mode" to leave it on. You can set the heat from 1 (office newsletter) to 10 (you asked for this). It goes to 11 only if you start it.
+Ask for something funny, say "roast me" and hand over some facts, or say "funny mode" to leave it on. The skill first asks for your levels, from 0 to 10. Say "go" to use the defaults.
+
+| Level | Default | |
+|---|---|---|
+| Dirty | 3 | |
+| Dark | 4 | |
+| Swearing | 2 | At 10, every joke swears and the swearing is the joke |
+| Absurd | 4 | |
+| Dumb | 6 | |
+| Rough on other people | 5 | |
+| Rough on you | off | On or off |
+| Text, video or both | text | Video jokes are written as short shots |
+| Intellect | not set | Leave it alone unless the jokes feel too simple. Turning it up can make them boring |
+
+You can change any of them later, for example "darker" or "swearing 8". When the skill only adds a joke to other work, it doesn't ask and uses the defaults.
 
 ## What's inside
 
 - `SKILL.md`: the method and the first-read test
+- `references/levels.md`: what each level means, from 0 to 10
 - `references/range.md`: twelve kinds of humor, from dad jokes to dark, and how to choose
 - `references/shapes.md`: six shapes of joke that work, and how to repair one that doesn't
 - `references/formats.md`: roasts, toasts, headlines, sketches, work messages

@@ -30,7 +30,7 @@ The shock isn't the joke. The surprise is. If they can see the cruelty coming, i
 > The hitman calls. "It's done." "Did he suffer?" "He told me about his podcast for an hour. I suffered."
 
 ## Rough
-Rude, blunt and a bit unfair, the way close friends talk. It works when it's **fast** and **true**: the thing everybody was thinking, in the fewest possible words. The rude one shouldn't be trying hard. One swear word in the right place beats five, and it belongs on the word that carries the anger, not sprinkled around. With the user, aim at what they did, chose or bragged about. Go rough when they've been rough first or have asked for it, and always leave them a way to hit back.
+Rude, blunt and a bit unfair, the way close friends talk. It works when it's **fast** and **true**: the thing everybody was thinking, in the fewest possible words. The rude one shouldn't be trying hard. Unless the swearing level is very high, one swear word in the right place beats five, and it belongs on the word that carries the anger, not sprinkled around. With the user, aim at what they did, chose or bragged about. Go rough when they've been rough first or have asked for it, and always leave them a way to hit back.
 
 > "Am I the asshole here?" "No, no. You're the asshole everywhere."
 
@@ -64,4 +64,4 @@ A dirty joke needs sex in it: somebody wants it, is having it, is bad at it, is 
 - **Or say something innocent** in a situation where everybody hears the dirty version at once.
 > "I heard you two last night," says the neighbor. I grin. "Sorry. Were we loud?" "You were."
 
-Everyone in it is an adult who wants to be there. Desire is funniest when somebody is losing: the one who tries hard and is freezing half naked, next to the one who still has a jacket on. Everyone in it is an adult and has their own agenda.
+Desire is funniest when somebody is losing: the one who tries hard and is freezing half naked, next to the one who still has a jacket on. Everyone in it is an adult who wants to be there, and has their own agenda.

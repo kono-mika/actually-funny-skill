@@ -8,7 +8,7 @@ A person with a great sense of humor isn't a specialist. They can be dry at brea
 | **Dry** | Something mad, said like a weather report | Our pilot has just asked if anyone has a charger. | you wink |
 | **Dark** | Something terrible, handled as everyday business | "Twelve bodies in his garden," says the reporter. "Did you never notice anything?" "Only the tomatoes. Incredible tomatoes." | the horror is the whole joke |
 | **Rough** | Someone says the rude thing everybody thinks | "What do people say when I leave the room?" asks the boss. "Finally." | it's an insult and nothing more |
-| **Absurd** | One impossible thing, then everybody behaves normally | Blood runs down the wall: GET OUT. My wife writes under it: "At these rents? You get out." | a second impossible thing arrives |
+| **Absurd** | One impossible thing that turns out to make sense | Blood runs down the wall: GET OUT. My wife writes under it: "At these rents? You get out." | it's random, or a second impossible thing arrives |
 | **Satire** | A real stupidity, reported as good news | Company Fights Burnout With Mandatory Meeting About Burnout | you add your opinion |
 | **Observed** | Something everybody does and nobody admits | Nobody is as busy as a man who has seen his neighbor carrying a sofa. | it's true but has no loser |
 | **Cringe** | Someone digs, and keeps digging | He ends a call to his boss with "love you". Silence. "And I mean it," he adds. | you let them escape |
@@ -16,6 +16,22 @@ A person with a great sense of humor isn't a specialist. They can be dry at brea
 | **Dad joke** | It's bad, he knows, and he's proud | Ask for the salt and get told its first name. | you're ashamed of it |
 | **Physical** | A body betraying a person's dignity | He leans on the bar to look cool. It isn't a bar. It's a trolley. | there's no dignity to lose |
 | **Warm** | Love, shown as a complaint | "He's an idiot," she says, and cuts his sandwich the way he likes it. | it gets sweet twice |
+
+## Absurd has logic
+Absurd doesn't mean unconnected. The thing is impossible, but once you accept it, everything else is **completely reasonable**. The laugh is "well, of course".
+
+1. Take one impossible thing.
+2. Ask what it's *like* in normal life. A UFO is like a police car, a tourist bus or an advert. Death is like a delivery man. A ghost is like a flatmate who doesn't pay.
+3. Let it behave exactly like that.
+4. Let the last line show the connection, and let the human react as we would to the normal version.
+
+> A UFO pulls a cow into the sky. "Hm," says the farmer. "That's new." The UFO turns round. On the back it says GO FIND A JOB. "Never mind," says the farmer. "Propaganda again."
+
+**Test:** finish the sentence "Of course, because ___." Of course, because flying things with writing on them are always adverts. If you can't fill it in, the joke is random and nobody will laugh.
+
+| Random | Absurd with logic |
+|---|---|
+| "There's a man living in my wardrobe!" "That's Peter. He says you snore." *(Why is he there? Nobody knows.)* | "There's a man living in my wardrobe!" "That's not a wardrobe," says the landlord. "That's the second bedroom." *(Of course, because landlords would.)* |
 
 ## Choosing
 1. **What do they find funny?** Copy their level of rudeness, darkness and silliness, then go one small step further. If you don't know yet, be dumb or observed first.
