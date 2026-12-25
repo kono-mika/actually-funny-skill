@@ -5,7 +5,10 @@ A pun alone gets a groan. A new word gets a laugh when it says something rude an
 ## New words
 Take a word people are proud of, and change one part so that it tells the truth.
 
-> "I'm a workaholic." "You're a workahologram. From far away it looks like somebody's working."
+> «Мой муж топ-менеджер». «Стоп-менеджер. За что ни возьмётся, всё встаёт». «Не всё», вздыхает жена.
+> *(A top manager becomes a stop manager: whatever he touches stands still. In Russian the same word means "gets hard". "Not everything," sighs his wife.)*
+
+The new word alone gets a smile. The laugh comes from what somebody does with it, which here is the wife.
 
 1. **Start from what they call themselves:** a job, a title, a virtue, a diploma, a diet.
 2. **Ask what they really are:** lazy, cheap, loud, drunk, late, scared.
@@ -16,26 +19,26 @@ Take a word people are proud of, and change one part so that it tells the truth.
 Other ways to bend a word:
 - **Take a fixed phrase and swap one word** for the honest one. The more official the phrase, the better.
 - **A rude word in an official form:** a report, a department, a diploma, a medical diagnosis.
-- **Take a phrase both ways.** The normal meaning comes first, and the dirty one arrives with somebody's answer.
+- **Take a phrase both ways.** The normal meaning comes first, and the dirty one arrives with somebody's answer: "How do you plead?" asks the judge. "On my knees, Martin. You know that."
+- **Let somebody mishear it,** and answer the wrong word with complete sense.
+- **Hit back with their own word:** "I'm an introvert." "You're an intropervert. Get out of my hedge."
 - **Rename the person** after what they just did, and keep the name for the rest of the conversation. That's how nicknames work among friends.
 
-Search your memory first: the obvious blend already exists, and people have seen it on a mug. Write fifteen and keep two. One invented word per joke, and never a whole list of them in a normal conversation.
+Search your memory first: the obvious blend already exists, and people have seen it on a mug. Write fifteen and keep two. One invented word per joke, and no lists of them unless somebody asks for a list. Change the pattern too: "I'm X." "You're Y." gets old after two.
 
 **In every language, build from that language.** Some, like Russian and German, make new words easily, with prefixes, endings and swear words that fit onto nearly anything. English is better at blends, nicknames and double meanings. Spanish likes diminutives, big endings and rhyme. Nothing here can be translated.
 
 ## Sounds
-A sound is funny when it's **the answer**. Somebody asks a serious question, and the ending is a noise that tells everything.
+In writing, most sound jokes fail. A noise on the page is flat, and the reader has to work out who made it and why. Use one rarely. It works when the noise **convicts somebody**, best of all when the thing they're asking about is inside that person.
 
-> "Has anybody seen my goose?" The child opens his mouth to say no. "Honk."
+> "Who ate the goose?" Everybody is silent. Grandpa hiccups: "Honk."
 
-- **The sound comes last,** and nobody explains it.
-- **The sound gives somebody away:** what they ate, where they are, who is in the wardrobe.
-- **Everybody must know the sound at once,** and it must be spelled the way that language spells it. A goose says "honk" in English, "га-га" in Russian and "cua cua" is a duck in Spanish.
-- **People making sounds are better than things making sounds.** A grown man doing the noise of his car for a mechanic, seriously, twice, because the mechanic asks.
-- **Let an expert take the noise seriously.**
-- A fart or a burp is only a noise. If it says something, like the goose, it's a joke.
+- **A serious question first,** then the noise as the answer. It comes last and nobody explains it.
+- **One noise, one guilty person.** If it isn't clear at once who made it and what it proves, it's dead.
+- **Everybody must know the sound,** spelled the way that language spells it. A goose says "honk" in English and "га-га" in Russian.
+- **What failed in testing:** engine noises for a mechanic, a cow on the phone, a censor's beep, and a voice from the wardrobe.
 
-In a video or a game, use the real sound, and hold the picture on the face of the person who made it.
+In a video or a game, sounds are much stronger. Use the real one, and hold the picture on the face of the person who made it.
 
 ## Words that sound funny
 Rare, short words with hard or silly sounds are funnier than common ones: "waddle", "trout", "buffoon". When two words mean the same, take the one that is nicer to shout. That helps a joke, but it can't replace one.

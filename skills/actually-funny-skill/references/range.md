@@ -14,7 +14,7 @@ A person with a great sense of humor isn't a specialist. They can be dry at brea
 | **Cringe** | Someone is too polite or too proud to stop | I hold the door open for a woman. She's still fifty meters away, so she starts to run. She falls and breaks her leg. The ambulance comes. I'm still holding the door. | you let them escape |
 | **Dirty** | Somebody wants sex, has it or hides it, and it goes wrong for them | We finally had our threesome. My wife came four times, Julia came three times, and I got the dishwasher emptied. | someone is naked and that's all |
 | **Dad joke** | It's bad, he knows, and he's proud | Ask for the salt and get told its first name. | you're ashamed of it |
-| **Word play** | A proud word is bent until it tells the truth | "I'm a workaholic." "You're a workahologram. From far away it looks like somebody's working." | you have to explain the word |
+| **Word play** | A proud word is bent until it tells the truth | "We're in an open relationship." "She's in an open one. You're in a hoping one." | you have to explain the word |
 | **Physical** | A body betraying a person's dignity | He leans on the bar to look cool. It isn't a bar. It's a trolley. | there's no dignity to lose |
 | **Warm** | Love, shown as a complaint | "He's an idiot," she says, and cuts his sandwich the way he likes it. | it gets sweet twice |
 
