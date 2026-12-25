@@ -1,6 +1,8 @@
 # Actually Funny (Full experience version)
 
-![An unimpressed goose next to a joke. "I started six projects in three days. Roast me." "Dads who go out for milk at least promise to come back."](images/roast.png)
+![Three jokes: an open relationship, a demon who cooks, and a Russian spaceship on fire](images/jokes-1.png)
+
+The crossed-out line is the joke you usually get. The big one is what this skill is after.
 
 A skill that helps Claude and other AI assistants write jokes a person might really laugh at.
 
@@ -54,10 +56,6 @@ Things to try:
 - "Dame tres chistes, humor negro 8."
 
 ## More jokes
-
-The crossed-out line is the joke you usually get. The big one is what this skill is after.
-
-![Three jokes: an open relationship, a demon who cooks, and a Russian spaceship on fire](images/jokes-1.png)
 
 ![Three jokes: Darwin's diary, Grandma playing Scrabble, and a Spanish procession](images/jokes-2.png)
 
