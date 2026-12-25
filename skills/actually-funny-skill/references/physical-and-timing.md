@@ -15,14 +15,14 @@ Often the funniest thing on the screen is a hand that moves two centimeters at t
 9. **Never the same fall twice.** If a gag returns, it returns changed: the victim now expects it, or expects it wrongly.
 10. **Winning coldly is cool, not funny.** A contemptuous look down at the loser gives a great moment and no laugh. For the laugh, show the loser's face, or let the winner slip straight afterwards.
 11. **Sincere failure is gold.** Something that clearly tried its best and came out terrible, such as an awful portrait hung with pride, beats something designed to look silly. Never let it wink.
-12. **Nobody is really hurt.** They get up. The dignity takes longer.
+12. **Nobody is really hurt**, unless Dark is at 5 or more. They get up. The dignity takes longer.
 
 ## The camera steps back
 The simplest visual joke there is. Start close, on a face and a voice that make us believe one thing. Hold it. Move back and show where they really are. One reveal, no words after it.
 - Close: a man at an airport, laughing about "some idiot" who is late for the plane. Back: he's standing at the wrong gate.
 - Close: "Twenty kilometers. Just me and the road." Back: he's on a bus.
 
-The person never notices. If they do, the joke is over.
+In this kind of gag the person doesn't notice. In a fall or an accident it's the opposite: the moment they notice is the laugh.
 
 ## The frame is part of the joke
 - **Show the truth from only one angle.** From behind, a man at the ship's rail heaves as if he's sick. He turns round, and he's caught a fish. That's Chaplin, a hundred years ago, and it still works.
@@ -31,7 +31,7 @@ The person never notices. If they do, the joke is over.
 - **The good deed at the wrong time.** Two enemies stop, help each other with something ordinary, are proud of it, and then remember.
 
 ## One gag, one idea
-Someone who looks at the screen for three seconds should get it. One person wants one thing, one thing goes wrong, and we see their face. If you need a second object, a second character or a second reveal, you have two gags. Keep the better one.
+Someone who looks at the screen for three seconds should get it. One person wants one thing, one thing goes wrong, and we see their face. If you need a second object, a second character or a second reveal, you have two gags. Keep the better one. The small reaction at the end is not a second gag. It's the first one landing.
 > A man holds the door for a woman who is still far away. She starts running. She thanks him, out of breath, and goes in. He walks off. She comes back out. It wasn't her door.
 
 ## The serious commentator

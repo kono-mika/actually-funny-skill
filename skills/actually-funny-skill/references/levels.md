@@ -1,6 +1,6 @@
 # The levels
 
-A level says two things at once: how far a joke may go, and how many of the jokes go there. At 0 it never happens. At 5 it's in some of them. At 10 it's in every single one, at full strength. A level is a taste, not a target for one joke, so a set at Dark 4 and Dirty 4 has some dark jokes and some dirty ones, not ten jokes that are a bit of both.
+A level says two things at once: how far a joke may go, and how many of the jokes go there. At 0 it never happens. At 5 it's in some of them. At 10 it's in every single one, at full strength. A level is a taste, not a target for one joke, so a set at Dark 4 and Dirty 4 has some dark jokes and some dirty ones, not ten jokes that are a bit of both. With only one to three jokes, let the highest levels decide what they're about, and use the others as limits.
 
 | Level | 0 | 3 | 5 | 7 | 10 |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@ A level says two things at once: how far a joke may go, and how many of the joke
 - **Both:** mix them, and mark the video ones.
 
 ## Playing with the levels
+- **Swearing at 10 in a video** may use words. Give them to the person or place where they fit least, and let everything around them stay polite.
 - **Swearing at 10** still needs a joke underneath. The fun is in the rhythm, in the wrong moment and in the wrong person: a priest, a children's book, a very polite email. Invent combinations. The same word five times is only noise. Slurs aren't swearing, and no level unlocks them.
 - **Intellect** changes what the joke is *about*, never how hard the ending is to understand. The reader may need to know who Napoleon was. They must never have to work out what happened. If somebody sets it high, warn them once that jokes get less funny up there, then do it properly.
 - **High Dumb and high Intellect** go well together: a great mind being an idiot.

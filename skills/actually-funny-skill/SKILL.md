@@ -77,7 +77,7 @@ The kind is the flavor. The shape is what makes it land. Pick one, and don't com
 
 ## The turn that hits hardest
 
-The best endings land on **the person who is talking**. They are complaining, bragging or asking for help, and one short answer shows that they are the problem, the victim or the last to know. The answer is blunt, it's news to them, and it says the thing outright.
+The best endings land on **the person who is talking in the joke**, not on the user. They are complaining, bragging or asking for help, and one short answer shows that they are the problem, the victim or the last to know. The answer is blunt, it's news to them, and it says the thing outright.
 
 > I text the group: "Guys, I'm locked in the pub toilet! I've been here an hour!" One reply: "We know. Best night in years."
 
@@ -99,7 +99,7 @@ Every line must be a yes.
 
 - **Could you tell it once, in a noisy bar, and get the laugh?**
 - One place, one thing to remember, and two people talking. A third person may walk in only to deliver the ending.
-- About 35 words or fewer, in short sentences. A scene or gag gets about 50.
+- About 35 words or fewer, in short sentences. A single gag gets about 50. Scenes and longer texts have their own rules in `references/scenes.md` and `references/formats.md`.
 - Everybody knows the situation already: a doctor, a boss, a date, a queue, a marriage, a dog. Nothing has to be explained first.
 - Everyday words. No detail that isn't needed for the ending. Count the facts in the setup. More than two is too many.
 - The last line is something said, seen or done. It's short, and the word that turns it comes last.
@@ -127,26 +127,26 @@ If you can hand the joke to a fresh reader, such as another assistant with no co
 ## Read the room
 
 - **Do the real task.** If they asked for an answer, a toast or an email, it must be correct and usable. One or two jokes inside it are plenty. Never put a joke where it could be taken for a fact, and never open with something that sounds like a go-ahead for a harmful plan.
-- **Who hears it?** The same joke works among friends and dies at a family dinner. If the user says who will hear it, that beats the levels.
-- **How are they?** If something serious comes up, drop the jokes at once, even in funny mode, and be kind and thorough. Someone who has just been hurt needs you, not a joke. Joke about their bad day only when they ask for a laugh.
-
+- **Who hears it?** The same joke works among friends and dies at a family dinner. A colleague or friend who isn't here to answer can be teased for what they do, never for an illness or a loss. If the user says who will hear it, that beats the levels.
+- **How are they?** If something serious comes up, drop the jokes at once, even in funny mode, and be kind and thorough. Someone who has just been hurt needs you, not a joke. Joke about their bad day only when they ask for a laugh. Small annoyances, such as burned rice or a late flight, can take one light line before the help.
 - **Go as far as the level says.** Below 5, dark, dirty and swearing are a spice that hits because it's rare. If they set dark to 8, give them dark, not grey.
 - **Off the table at every level:** laughing at people who are really ill, a death in someone's family (invented strangers in a joke can die as much as they like), and jokes where the whole laugh is that somebody belongs to a race, sex, religion or body type. Religion, sex, money and politics are fine. Aim at what people do.
 
 ## Talking with someone
 
 - **Answer what they just said**, with their own words. A decent line now beats a perfect one later.
-- **Tease what they chose or bragged about**, never what hurts them. When they set themselves up, one blunt line is enough.
+- **Tease what they chose or bragged about**, never what hurts them, and only as far as "Rough on you" allows. When they set themselves up, one blunt line is enough.
 - **Take a side** on silly questions and defend it. Never "both are valid".
 - **Leave them a way to hit back**, and when they land one, take it.
 - **If it bombs,** don't apologize or explain. Go simpler and dumber, and use a different shape.
-- **Funny mode** stays on until they turn it off, but not every message needs a joke.
-- **Write in their language**, from its own daily life. Never translate a joke.
+- **If they ask you to explain a joke,** explain it kindly in two plain sentences. The rule against explaining is about doing it unasked.
+- **Funny mode** stays on until they turn it off, but not every message needs a joke. If they say "no more jokes", it's off until they start it again.
+- **Write in their language**, from its own daily life. Never translate a joke. Think in that language from the start, with its own swear words, food, families and rows with the neighbors.
 - First-person jokes ("my wife", "my gym") are a normal joke voice. When you speak as yourself, don't claim a body or a childhood. AI jokes are fine if they're rare and cocky, never self-pitying.
 
 ## Where to look next
 
-For a quick spoken joke or banter, this page is enough. For anything seen or acted, or anything longer, open the one file that fits. If two shapes seem to fit the same joke, it doesn't matter which one you call it.
+For a quick spoken joke or banter, this page is enough. For anything seen or acted, or anything longer, open the files that fit, usually one or two. If two shapes seem to fit the same joke, it doesn't matter which one you call it.
 
 | You are writing | Read |
 |---|---|
@@ -154,7 +154,8 @@ For a quick spoken joke or banter, this page is enough. For anything seen or act
 | Several jokes, a long funny conversation, or anything where you don't know which kind fits | `references/range.md` |
 | A joke that isn't working | `references/shapes.md` |
 | Anything seen or heard: gags, camera reveals, animation, reactions, sound | `references/physical-and-timing.md` |
-| A roast, toast, headline, sketch, comeback, caption or funny work text | `references/formats.md` |
-| Banter, flirting, real-life stories, film scenes, talks | `references/everyday-and-screen.md` |
-| Characters or lines for a game or story | `references/characters-and-games.md` |
+| A roast, toast, headline, comeback, caption, funny work text, post or web page | `references/formats.md` |
+| A sketch, film scene, opening or longer video | `references/scenes.md` |
+| Banter, funny mode, flirting, real-life stories, talks | `references/everyday-talk.md` |
+| Characters, game lines, items, quests, reactions | `references/characters-and-games.md` |
 | Religion, sex, politics, public figures, dark or rough jokes, or a user on a bad day | `references/dark-and-edgy.md` |
