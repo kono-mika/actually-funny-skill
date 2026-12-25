@@ -6,6 +6,7 @@ A swear word is funny because of who says it, where, and how badly they need it.
 - **The wrong mouth.** The nicest person in the room swears best.
 - **A reason.** Something falls on a foot, a printer dies, somebody loses at cards.
 - **Everybody else stays correct.** They repeat it, spell it, translate it or ask a sensible question about it. That reaction is usually the joke.
+- **In a roast or a comeback,** one swear word per hit is plenty. Put it on the word that hurts most.
 - **Rhythm.** Two short words and a long one beat five of the same.
 
 > First English lesson. "Repeat after me," says the teacher, and drops the dictionary on his foot. "Ow! Fuck! You fat bastard shitting book!" Twenty students, perfectly together: "Ow! Fuck! You fat bastard shitting book!"

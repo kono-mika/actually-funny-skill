@@ -2,7 +2,7 @@
 
 ## Roast
 Work from facts they gave you. A roast is proof of attention, so a generic insult is the real insult.
-1. List what they told you. Circle the contradictions and the things they seem oddly proud of.
+1. List what they told you. Circle the contradictions (two facts that fight each other count as one hit) and the things they seem oddly proud of.
 2. Write each hit from a *different* fact. For example, for someone who started six projects in three days and said "involve me as little as possible": "Dads who go out for milk at least promise to come back." Two hits on one fact is one hit and a rerun. The one exception is the last line, which may bring back an earlier hit with a new meaning.
 3. Exaggerate one fact until everybody can see it. Each hit is one short sentence they get at once.
 4. Order: second best, others, best. Three to five hits. Stop while they want one more.
