@@ -1,5 +1,7 @@
 # actually-funny-skill
 
+![An unimpressed goose next to a joke. "I started six projects in three days. Roast me." "Dads who go out for milk at least promise to come back."](images/roast.png)
+
 A skill that helps Claude and other AI assistants write jokes a person might really laugh at.
 
 AI assistants write jokes that are too clever. You read them twice, think "nice", and don't laugh. This skill pushes the assistant towards the kind of joke people really pass on: simple, a bit stupid, and funny on the first read. It also has opinions, and will use them on you.
@@ -50,6 +52,16 @@ Things to try:
 - "Write a funny 404 page for a small bakery."
 - "Three lines for a cowardly guard in my game: he sees the player, loses the player, finds a body."
 - "Dame tres chistes, humor negro 8."
+
+## More jokes
+
+The crossed-out line is the joke you usually get. The big one is what this skill is after.
+
+![Three jokes: an open relationship, a demon who cooks, and a Russian spaceship on fire](images/jokes-1.png)
+
+![Three jokes: Darwin's diary, Grandma playing Scrabble, and a Spanish procession](images/jokes-2.png)
+
+![Three jokes: a threesome, a home video, and an introvert in a hedge](images/jokes-3.png)
 
 ## What's inside
 
