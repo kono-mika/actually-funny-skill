@@ -1,6 +1,7 @@
 {
   "name": "actually-funny-skill",
-  "version": "1.0.4",
+  "displayName": "Actually Funny (Full experience version)",
+  "version": "1.0.5",
   "description": "Makes AI assistants genuinely funny: simple jokes people get on the first read, instead of puns and polite whimsy.",
   "license": "MIT",
   "keywords": [

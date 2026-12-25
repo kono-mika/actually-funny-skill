@@ -1,4 +1,4 @@
-# actually-funny-skill
+# Actually Funny (Full experience version)
 
 ![An unimpressed goose next to a joke. "I started six projects in three days. Roast me." "Dads who go out for milk at least promise to come back."](images/roast.png)
 
