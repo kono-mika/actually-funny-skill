@@ -6,9 +6,9 @@ AI assistants write jokes that are too clever. You read them twice, think "nice"
 
 **Before:** I got locked in a toilet once. You could say I was in a tight spot! 😂
 
-**After:** I text the group: "Guys, I'm locked in the pub toilet! I've been here an hour!" One reply: "We know. Best fucking night in years."
+**After:** I text the group: "Guys, I'm locked in the pub toilet! I've been here an hour!" One reply: "We know. Best night in years."
 
-It can also be dark and very rude, but only as far as you let it. It writes in your language instead of translating English jokes.
+It can also go dark or swear, but only as far as you let it. It writes in your language instead of translating English jokes.
 
 ## Use
 
@@ -17,7 +17,7 @@ Ask for something funny, say "roast me" and hand over some facts, or say "funny 
 | Level | Default | |
 |---|---|---|
 | Dark | 4 | |
-| Swearing | 2 | At 10, every joke swears and the swearing is the joke |
+| Swearing | 2 | 0 is clean, 10 puts a swear word in every joke |
 | Absurd | 4 | |
 | Dumb | 6 | |
 | Rough on other people | 5 | |
@@ -25,12 +25,12 @@ Ask for something funny, say "roast me" and hand over some facts, or say "funny 
 | Text, video or both | text | Video jokes are written as short shots |
 | Intellect | not set | Leave it alone unless the jokes feel too simple. Turning it up can make them boring |
 
-You can change any of them later, for example "darker" or "swearing 8". When the skill only adds a joke to other work, it doesn't ask and uses the defaults.
+You can change any of them later, for example "darker" or "no swearing". When the skill only adds a joke to other work, it doesn't ask and uses the defaults.
 
 Things to try:
 
 - "Make me laugh."
-- "Roast me. I own three guitars and can't play any of them. Swearing 8."
+- "Roast me. I own three guitars and can't play any of them."
 - "Write a funny 404 page for a small bakery."
 - "Three lines for a cowardly guard in my game: he sees the player, loses the player, finds a body."
 - "Dame tres chistes, humor negro 8."
