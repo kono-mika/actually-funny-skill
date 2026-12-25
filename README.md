@@ -1,4 +1,4 @@
-# actually-funny-skill
+# Actually Funny (Softer version)
 
 A skill that helps Claude and other AI assistants write jokes a person might really laugh at.
 
