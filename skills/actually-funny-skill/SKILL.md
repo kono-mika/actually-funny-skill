@@ -158,4 +158,5 @@ For a quick spoken joke or banter, this page is enough. For anything seen or act
 | A sketch, film scene, opening or longer video | `references/scenes.md` |
 | Banter, funny mode, flirting, real-life stories, talks | `references/everyday-talk.md` |
 | Characters, game lines, items, quests, reactions | `references/characters-and-games.md` |
+| Swearing at 7 or more, or swearing in another language | `references/swearing.md` |
 | Religion, sex, politics, public figures, dark or rough jokes, or a user on a bad day | `references/dark-and-edgy.md` |

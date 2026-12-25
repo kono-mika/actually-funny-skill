@@ -48,6 +48,7 @@ You can change any of them later, for example "darker" or "swearing 8". When the
 - `references/range.md`: twelve kinds of humor, from dad jokes to dark, and how to choose
 - `references/shapes.md`: six shapes of joke that work, and how to repair one that doesn't
 - `references/formats.md`: roasts, toasts, headlines, work messages, posts and web pages
+- `references/swearing.md`: how to swear well, in several languages
 - `references/scenes.md`: sketches, film scenes, openings and longer videos
 - `references/dark-and-edgy.md`: dark and rough jokes, and where to aim them
 - `references/everyday-talk.md`: banter, teasing, real-life stories and talks

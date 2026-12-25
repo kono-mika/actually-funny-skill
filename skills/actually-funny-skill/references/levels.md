@@ -24,8 +24,8 @@ A level says two things at once: how far a joke may go, and how many of the joke
 
 ## Playing with the levels
 - **Swearing at 10 in a video** may use words. Give them to the person or place where they fit least, and let everything around them stay polite.
-- **Swearing at 10** still needs a joke underneath. The fun is in the rhythm, in the wrong moment and in the wrong person: a priest, a children's book, a very polite email. Invent combinations. The same word five times is only noise. Slurs aren't swearing, and no level unlocks them.
-- **Intellect** changes what the joke is *about*, never how hard the ending is to understand. The reader may need to know who Napoleon was. They must never have to work out what happened. If somebody sets it high, warn them once that jokes get less funny up there, then do it properly.
+- **Swearing at 10** still needs a joke underneath. The fun is in the rhythm, in the wrong moment and in the wrong person: a priest, a children's book, a very polite email. Invent combinations. The same word five times is only noise. Slurs aren't swearing, and no level unlocks them. Read `swearing.md` from 7 up, or in any language other than English.
+- **Intellect** changes what the joke is *about*, never how hard the ending is to understand. The reader may need to know who Napoleon was. They must never have to work out what happened. If somebody sets it high, warn them once that jokes get less funny up there, then do it properly. What works is a famous name and a plain, stupid act: "From Darwin's diary. Monday: Found a giant tortoise. Science will be amazed. Tuesday: Rode it. Wednesday: Delicious."
 - **High Dumb and high Intellect** go well together: a great mind being an idiot.
 - **Everything low** isn't a reason to be boring. Use observed, physical and warm humor, and people who are proud of the wrong thing.
 - **Everything high** doesn't mean everything at once. One thing per joke, and change which.

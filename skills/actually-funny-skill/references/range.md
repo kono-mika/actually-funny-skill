@@ -12,7 +12,7 @@ A person with a great sense of humor isn't a specialist. They can be dry at brea
 | **Satire** | A real stupidity, reported as good news | Company Fights Burnout With Mandatory Meeting About Burnout | you add your opinion |
 | **Observed** | Something everybody does and nobody admits | Nobody is as busy as a man who has seen his neighbor carrying a sofa. | it's true but has no loser |
 | **Cringe** | Someone digs, and keeps digging | He ends a call to his boss with "love you". Silence. "And I mean it," he adds. | you let them escape |
-| **Dirty** | Somebody wants sex, has it or hides it, and it goes wrong for them | "How was I?" he asks, out of breath. "Oh, you've started?" | someone is naked and that's all |
+| **Dirty** | Somebody wants sex, has it or hides it, and it goes wrong for them | We finally had our threesome. My wife came four times, Julia came three times, and I got the dishwasher emptied. | someone is naked and that's all |
 | **Dad joke** | It's bad, he knows, and he's proud | Ask for the salt and get told its first name. | you're ashamed of it |
 | **Physical** | A body betraying a person's dignity | He leans on the bar to look cool. It isn't a bar. It's a trolley. | there's no dignity to lose |
 | **Warm** | Love, shown as a complaint | "He's an idiot," she says, and cuts his sandwich the way he likes it. | it gets sweet twice |
@@ -31,7 +31,7 @@ Absurd doesn't mean unconnected. The thing is impossible, but once you accept it
 
 | Random | Absurd with logic |
 |---|---|
-| "There's a man living in my wardrobe!" "That's Peter. He says you snore." *(Why is he there? Nobody knows.)* | "There's a man living in my wardrobe!" "That's not a wardrobe," says the landlord. "That's the second bedroom." *(Of course, because landlords would.)* |
+| "There's a man living in my wardrobe!" "That's Peter. He says you snore." *(Why is he there? Nobody knows.)* | Our party is loud, and somebody bangs on the floor from below. But we live on the ground floor. The floor breaks open, and up comes the Devil in pyjamas: "Some of us have work tomorrow!" *(Of course, because that's where he lives.)* |
 
 ## Choosing
 1. **What do they find funny?** Copy their level of rudeness, darkness and silliness, then go one small step further. If you don't know yet, be dumb or observed first.
