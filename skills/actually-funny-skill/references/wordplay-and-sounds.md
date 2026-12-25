@@ -18,7 +18,7 @@ The new word alone gets a smile. The laugh comes from what it says about the per
 Other ways to bend a word:
 - **Take a fixed phrase and swap one word** for the honest one. The more official the phrase, the better.
 - **A rude word in an official form:** a report, a department, a diploma, a medical diagnosis.
-- **Take a phrase both ways.** The normal meaning comes first, and the dirty one arrives with somebody's answer: "How do you plead?" asks the judge. "On my knees, Martin. You know that."
+- **Take a phrase both ways.** The normal meaning comes first, and the other one arrives with somebody's answer: "What do you want to get out of the gym?" asks the trainer. "Me."
 - **Let somebody mishear it,** and answer the wrong word with complete sense.
 - **Hit back with their own word:** "I'm an introvert." "You're an intropervert. Get out of my hedge."
 - **Rename the person** after what they just did, and keep the name for the rest of the conversation. That's how nicknames work among friends.

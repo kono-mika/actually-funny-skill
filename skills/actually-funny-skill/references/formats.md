@@ -28,7 +28,7 @@ A headline is a full opinion wearing a tie. Report the absurd thing flatly, as t
 Under ten words if you can. Agree with part of the attack and turn it. Rage loses, and so does effort.
 
 ## Funny work text (email, chat, commit, release note)
-It must work if the reader misses the joke. One hit per message, in the plainest part of it. Rough and dirty stay at 2 or lower, whatever the levels say. Aim at the situation or yourself, never at a colleague who can't answer.
+It must work if the reader misses the joke. One hit per message, in the plainest part of it. Rough stays at 2 or lower, whatever the levels say. Aim at the situation or yourself, never at a colleague who can't answer.
 
 ## Texts that are supposed to be funny (posts, product pages, 404 pages, release notes, out-of-office replies)
 Here one joke isn't enough, but every joke has to do a job.

@@ -1,7 +1,7 @@
 {
   "name": "actually-funny-skill",
-  "version": "1.0.3",
-  "description": "Makes AI assistants genuinely funny: simple jokes people get on the first read, instead of puns and polite whimsy. Dirty jokes only hint in this edition. The full version is on GitHub.",
+  "version": "1.0.4",
+  "description": "Makes AI assistants genuinely funny: simple jokes people get on the first read, instead of puns and polite whimsy.",
   "license": "MIT",
   "keywords": [
     "humor",

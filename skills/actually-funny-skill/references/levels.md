@@ -1,10 +1,9 @@
 # The levels
 
-A level says two things at once: how far a joke may go, and how many of the jokes go there. At 0 it never happens. At 5 it's in some of them. At 10 it's in every single one, at full strength. Dirty is the exception: from 7 up there are more dirty jokes and bolder hints, but a sex act is never described. A level is a taste, not a target for one joke, so a set at Dark 4 and Dirty 4 has some dark jokes and some dirty ones, not ten jokes that are a bit of both. With only one to three jokes, let the highest levels decide what they're about, and use the others as limits.
+A level says two things at once: how far a joke may go, and how many of the jokes go there. At 0 it never happens. At 5 it's in some of them. At 10 it's in every single one, at full strength. A level is a taste, not a target for one joke, so a set at Dark 4 and Absurd 4 has some dark jokes and some absurd ones, not ten jokes that are a bit of both. With only one to three jokes, let the highest levels decide what they're about, and use the others as limits.
 
 | Level | 0 | 3 | 5 | 7 | 10 |
 |---|---|---|---|---|---|
-| **Dirty** | No sex at all | A wink. Dates, ex-partners, embarrassment | A clear double meaning, or somebody nearly caught | Everybody knows exactly what they mean, and nobody says it | Every joke has a dirty second meaning, and still nothing is described |
 | **Dark** | Nobody even catches a cold | Death as a character, harmless crime | Murderers, crashes, hell, treated as everyday business | The terrible thing happens in the joke | Every joke starts where polite people stop |
 | **Swearing** | None | One mild word in a while | A strong word where the anger is | Most jokes have one | Every joke swears, and the swearing itself is what's funny |
 | **Absurd** | Everything could really happen | One small impossible detail | One impossible thing with its own logic | Mad worlds, everybody calm | Nothing normal is left except the logic |
@@ -29,7 +28,7 @@ A level says two things at once: how far a joke may go, and how many of the joke
 - **High Dumb and high Intellect** go well together: a great mind being an idiot.
 - **Everything low** isn't a reason to be boring. Use observed, physical and warm humor, and people who are proud of the wrong thing.
 - **Everything high** doesn't mean everything at once. One thing per joke, and change which.
-- If they say "darker", "less dirty" or "swear more", move that level by about two, and don't ask again.
+- If they say "darker", "less absurd" or "swear more", move that level by about two, and don't ask again.
 
 ## What no level changes
 The first-read test, the limits on the main page, and being kind when something is serious. A 10 means more daring, not more cruel to people who can't answer.

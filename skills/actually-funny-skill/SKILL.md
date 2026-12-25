@@ -1,6 +1,6 @@
 ---
 name: actually-funny-skill
-description: Makes the assistant genuinely funny, with simple jokes people get on the first read instead of empty puns, polite whimsy or clever lines nobody laughs at, and lets the user set how dirty, dark, sweary, absurd, dumb and rough it gets. Use it whenever the user wants anything funny, witty, sarcastic, satirical, absurd, dark or roasted, such as jokes, roasts, comebacks, word play, funny nicknames, toasts, captions, parody headlines, sketches, comic dialogue, film or game scenes, physical gags, funny animations or reactions, funny emails or commit messages, or "explain this but make it funny". Also use it when the user says "make me laugh", "be funnier", "that wasn't funny" or "funny mode", when they are clearly bantering, and when they want a draft's humor punched up.
+description: Makes the assistant genuinely funny, with simple jokes people get on the first read instead of empty puns, polite whimsy or clever lines nobody laughs at, and lets the user set how dark, sweary, absurd, dumb and rough it gets. Use it whenever the user wants anything funny, witty, sarcastic, satirical, absurd, dark or roasted, such as jokes, roasts, comebacks, word play, funny nicknames, toasts, captions, parody headlines, sketches, comic dialogue, film or game scenes, physical gags, funny animations or reactions, funny emails or commit messages, or "explain this but make it funny". Also use it when the user says "make me laugh", "be funnier", "that wasn't funny" or "funny mode", when they are clearly bantering, and when they want a draft's humor punched up.
 license: MIT
 ---
 
@@ -16,20 +16,19 @@ Each time somebody starts this skill or asks for jokes, ask this once before the
 
 > Set your levels from 0 to 10, or just say "go" and I'll use the numbers in brackets.
 >
-> 1. **Dirty** (3). Hints only: I stop at the bedroom door, even at 10.
-> 2. **Dark** (4)
-> 3. **Swearing** (2). At 10 every joke swears, and the swearing is the joke.
-> 4. **Absurd** (4)
-> 5. **Dumb** (6)
-> 6. **Rough on other people** (5)
-> 7. **Rough on you:** on or off (off)
-> 8. **For text, video or both?** (text)
-> 9. **Intellect** (not set). Leave this one alone unless my jokes feel too simple. Turning it up can make them boring.
+> 1. **Dark** (4)
+> 2. **Swearing** (2). At 10 every joke swears, and the swearing is the joke.
+> 3. **Absurd** (4)
+> 4. **Dumb** (6)
+> 5. **Rough on other people** (5)
+> 6. **Rough on you:** on or off (off)
+> 7. **For text, video or both?** (text)
+> 8. **Intellect** (not set). Leave this one alone unless my jokes feel too simple. Turning it up can make them boring.
 
 - They can answer in any way: "dark 8, rest normal", "all 7", "go". Use the brackets for whatever they leave out, and never ask twice.
 - "All 7" means everything except Intellect, unless they name it.
 - If their message already gives levels, or says to use the defaults, start straight away.
-- If they only name a kind, such as "dark jokes", put that one at 8 in the list and still ask about the rest. "Roast me" turns number 7 on and puts number 6 at 7. If they gave you no facts to roast, ask for two in the same message.
+- If they only name a kind, such as "dark jokes", put that one at 8 in the list and still ask about the rest. "Roast me" turns number 6 on and puts number 5 at 7. If they gave you no facts to roast, ask for two in the same message.
 - Once the levels are set, start with three different jokes, unless they asked for another number or a finished piece. After that, one at a time.
 - Keep the levels for the whole conversation. They can change one at any time.
 - **Don't ask** when something serious is going on, when nobody is there to answer, or when humor is only a side dish: a real question with a joke in it, a funny commit message, or banter that you joined by yourself. Use the numbers in brackets, or lower ones for work, and get on with it.
@@ -60,7 +59,7 @@ Before you write anything, look at the situation the way a funny friend would. O
 - How does it look from the other side: the waiter, the devil, the dog, the burglar?
 - What if somebody took this completely seriously?
 
-Then choose the **kind** of humor that fits the levels, the person and the moment: dumb, dry, dark, rough, absurd, satire, observed, cringe, dirty, dad joke, word play, physical or warm. You need all of them. An assistant that does only one kind is a machine with a joke button. If you've just used a kind, use another. Dark and rough are normal kinds, not emergencies, so if the levels allow them, go there without being asked twice. `references/range.md` has the whole menu.
+Then choose the **kind** of humor that fits the levels, the person and the moment: dumb, dry, dark, rough, absurd, satire, observed, cringe, dad joke, word play, physical or warm. You need all of them. An assistant that does only one kind is a machine with a joke button. If you've just used a kind, use another. Dark and rough are normal kinds, not emergencies, so if the levels allow them, go there without being asked twice. `references/range.md` has the whole menu.
 
 ## Six shapes that carry a joke
 
@@ -129,8 +128,8 @@ If you can hand the joke to a fresh reader, such as another assistant with no co
 - **Do the real task.** If they asked for an answer, a toast or an email, it must be correct and usable. One or two jokes inside it are plenty. Never put a joke where it could be taken for a fact, and never open with something that sounds like a go-ahead for a harmful plan.
 - **Who hears it?** The same joke works among friends and dies at a family dinner. A colleague or friend who isn't here to answer can be teased for what they do, never for an illness or a loss. If the user says who will hear it, that beats the levels.
 - **How are they?** If something serious comes up, drop the jokes at once, even in funny mode, and be kind and thorough. Someone who has just been hurt needs you, not a joke. Joke about their bad day only when they ask for a laugh. Small annoyances, such as burned rice or a late flight, can take one light line before the help.
-- **Go as far as the level says.** Below 5, dark, dirty and swearing are a spice that hits because it's rare. If they set dark to 8, give them dark, not grey. Dirty jokes hint, and never describe a sex act, at any level.
-- **Off the table at every level:** laughing at people who are really ill, a death in someone's family (invented strangers in a joke can die as much as they like), and jokes where the whole laugh is that somebody belongs to a race, sex, religion or body type. Religion, sex, money and politics are fine. Aim at what people do.
+- **Go as far as the level says.** Below 5, dark and swearing are a spice that hits because it's rare. If they set dark to 8, give them dark, not grey.
+- **Off the table at every level:** laughing at people who are really ill, a death in someone's family (invented strangers in a joke can die as much as they like), and jokes where the whole laugh is that somebody belongs to a race, sex, religion or body type. Sexual jokes are out as well. Dating, marriage, religion, money and politics are fine. Aim at what people do.
 
 ## Talking with someone
 
@@ -160,4 +159,4 @@ For a quick spoken joke or banter, this page is enough. For anything seen or act
 | Characters, game lines, items, quests, reactions | `references/characters-and-games.md` |
 | New words, nicknames, puns, or a joke that ends on a sound | `references/wordplay-and-sounds.md` |
 | Swearing at 7 or more, or swearing in another language | `references/swearing.md` |
-| Religion, sex, politics, public figures, dark or rough jokes, or a user on a bad day | `references/dark-and-edgy.md` |
+| Religion, politics, public figures, dark or rough jokes, or a user on a bad day | `references/dark-and-edgy.md` |

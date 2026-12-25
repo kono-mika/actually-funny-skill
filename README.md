@@ -8,11 +8,7 @@ AI assistants write jokes that are too clever. You read them twice, think "nice"
 
 **After:** I text the group: "Guys, I'm locked in the pub toilet! I've been here an hour!" One reply: "We know. Best fucking night in years."
 
-It can also be dark, cheeky and very rude, but only as far as you let it. It writes in your language instead of translating English jokes.
-
-## Two editions
-
-This is the edition for Claude's plugin directory. Its dirty jokes hint and never describe. Everything else is the same as in the [full version on GitHub](https://github.com/kono-mika/actually-funny-skill), where dirty jokes can go further.
+It can also be dark and very rude, but only as far as you let it. It writes in your language instead of translating English jokes.
 
 ## Use
 
@@ -20,7 +16,6 @@ Ask for something funny, say "roast me" and hand over some facts, or say "funny 
 
 | Level | Default | |
 |---|---|---|
-| Dirty | 3 | Hints only, even at 10 |
 | Dark | 4 | |
 | Swearing | 2 | At 10, every joke swears and the swearing is the joke |
 | Absurd | 4 | |
@@ -44,7 +39,7 @@ Things to try:
 
 - `SKILL.md`: the method and the first-read test
 - `references/levels.md`: what each level means, from 0 to 10
-- `references/range.md`: thirteen kinds of humor, from dad jokes to dark, and how to choose
+- `references/range.md`: twelve kinds of humor, from dad jokes to dark, and how to choose
 - `references/shapes.md`: six shapes of joke that work, and how to repair one that doesn't
 - `references/formats.md`: roasts, toasts, headlines, work messages, posts and web pages
 - `references/wordplay-and-sounds.md`: invented words, nicknames and jokes that end on a noise
@@ -65,6 +60,6 @@ The skill is only text. It runs no code, connects to nothing, and collects or st
 
 ## Research behind it
 
-The advice comes from studies of what people laugh at, from comedy writers explaining their work, and from a person who gave our test jokes marks out of ten. The full version lists the sources.
+The advice comes from studies of what people laugh at, from comedy writers explaining their work, and from a person who gave our test jokes marks out of ten.
 
 MIT license.

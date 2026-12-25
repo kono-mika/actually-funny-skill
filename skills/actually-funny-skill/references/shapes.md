@@ -67,7 +67,6 @@ The weak one wins with one line.
 
 | They have to work it out | They get it |
 |---|---|
-| "Talk dirty to me," she whispers. "Laundry day is Sunday." | "Talk dirty to me," she whispers. "I haven't washed these sheets since May." |
 | My friends sit me down, very serious. "Is this about the drinking?" "No. It's about the guitar." | "Is this about the drinking?" "No, keep drinking. Stop singing." |
 
 Three bigger repairs:

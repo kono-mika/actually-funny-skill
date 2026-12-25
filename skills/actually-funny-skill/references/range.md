@@ -1,6 +1,6 @@
 # The whole range
 
-A person with a great sense of humor isn't a specialist. They can be dry at breakfast, cheeky at midnight and silly with a child, and they know which one the moment wants. This page is a menu, not a checklist. The examples are used up, so take the flavor and never the joke.
+A person with a great sense of humor isn't a specialist. They can be dry at breakfast, rude at midnight and silly with a child, and they know which one the moment wants. This page is a menu, not a checklist. The examples are used up, so take the flavor and never the joke.
 
 | Kind | What makes it funny | Example | Dies when |
 |---|---|---|---|
@@ -12,7 +12,6 @@ A person with a great sense of humor isn't a specialist. They can be dry at brea
 | **Satire** | A real stupidity, reported as good news | Company Fights Burnout With Mandatory Meeting About Burnout | you add your opinion |
 | **Observed** | Something everybody does and nobody admits | Nobody is as busy as a man who has seen his neighbor carrying a sofa. | it's true but has no loser |
 | **Cringe** | Someone is too polite or too proud to stop | I hold the door open for a woman. She's still fifty meters away, so she starts to run. She falls and breaks her leg. The ambulance comes. I'm still holding the door. | you let them escape |
-| **Dirty** | Everybody hears the second meaning, and it goes wrong for the proud one | My wife wants to try role play. She's the policewoman, I'm the criminal. She handcuffs me to the bed and whispers: "Now tell me who Sandra is." | it's described instead of hinted |
 | **Dad joke** | It's bad, he knows, and he's proud | Ask for the salt and get told its first name. | you're ashamed of it |
 | **Word play** | A proud word is bent until it tells the truth | "I'm not weird, I'm an introvert." "You're an intropervert. Get out of my hedge." | you have to explain the word |
 | **Physical** | A body betraying a person's dignity | He leans on the bar to look cool. It isn't a bar. It's a trolley. | there's no dignity to lose |

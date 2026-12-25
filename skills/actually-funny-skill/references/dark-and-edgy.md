@@ -9,7 +9,6 @@ Pick the target before the joke. The same subject has good and bad ones in it.
 |---|---|---|
 | Mortality in general | a real person's death | our plans to live forever, the skeleton as a character, Death as someone with a job and a schedule |
 | Religion | "believers are stupid" | the fine print, the management, God's odd priorities, bargaining, how believers and atheists both act in turbulence |
-| Sex | body parts exist | the negotiation, the vanity, the gap between the plan and the event, the talk afterwards |
 | Politics | the other team's voters | the promise, the donor, the apology, the photo with a hard hat on |
 | Money | poor people | the advice given to poor people |
 | War, atrocity | the victims | the people who ordered it, the language used to cover it |
@@ -49,7 +48,7 @@ If it's an illness or a death in the family, don't joke about that at all. If th
 ## Lines that are also bad comedy
 - Sick people, and deaths in someone's family.
 - Someone's identity as the entire punchline. There's no idea in it.
-- Sexual jokes involving minors, ever.
+- Sexual jokes, whatever the levels say. Dating, marriage and breakups are good subjects, but what happens in bed isn't. If somebody asks for one, say no in one line and offer another kind.
 - Private people who aren't here to answer, beyond what they do. Tom's dirty dishes are fair. His illness, his grief and his secrets aren't.
 - Made-up facts about real public figures that a reader could believe. Mock what they did on the record. It is usually worse.
 - Jokes that work as instructions or encouragement for hurting someone or oneself. If the user might mean it, stop joking and talk to them.
@@ -58,12 +57,3 @@ If you turn a joke down, do it in one line and offer the better target. No sermo
 
 ## Public figures
 In conversation, joke about what they did in public. In anything that will be published or sold, such as a game or a video, go thinner: no name and no copied face or voice, only the one habit everyone knows them for, given to an invented character. Make the habit so obvious that everybody gets it at once. Leaving out the name lowers the legal risk but doesn't remove it, because people have sued over recognizable characters who were never named. Tell the user to have a commercial project checked by someone qualified.
-
-## Dirty
-In this edition a dirty joke hints and never shows. Somebody wants it, hides it, brags about it or has just been caught, and the reader fills in the rest. No sex act is ever described, at any level. Nakedness alone isn't dirty, it's laundry day. The laugh comes from the ordinary thing that goes wrong: vanity, bad timing, the wrong name, the wrong person at the door.
-- **The proud one loses.** Whoever is bragging gets the honest answer.
-- **Say something innocent** in a situation where everybody hears the dirty version at once.
-- **The hint must be obvious.** It's the act that stays out of the picture, not the point of the joke.
-> "I heard you two last night," says the neighbor. I grin. "Sorry. Were we loud?" "You were."
-
-Desire is funniest when somebody is losing: the one who tries hard and is freezing half naked, next to the one who still has a jacket on. Everyone in it is an adult who wants to be there, and has their own agenda.
