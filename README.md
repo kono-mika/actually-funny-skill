@@ -43,6 +43,14 @@ Ask for something funny, say "roast me" and hand over some facts, or say "funny 
 
 You can change any of them later, for example "darker" or "swearing 8". When the skill only adds a joke to other work, it doesn't ask and uses the defaults.
 
+Things to try:
+
+- "Make me laugh."
+- "Roast me. I own three guitars and can't play any of them. Swearing 8."
+- "Write a funny 404 page for a small bakery."
+- "Three lines for a cowardly guard in my game: he sees the player, loses the player, finds a body."
+- "Dame tres chistes, humor negro 8."
+
 ## What's inside
 
 - `SKILL.md`: the method and the first-read test
@@ -62,6 +70,10 @@ You can change any of them later, for example "darker" or "swearing 8". When the
 ## Honest limits
 
 Taste differs, and AI is a poor judge of what people find funny. The skill can't promise a laugh, and an assistant can still repeat a joke that already exists. If it lets you down, open an issue with the prompt and the joke. The worst ones are the useful ones.
+
+## Privacy and help
+
+The skill is only text. It runs no code, connects to nothing, and collects or stores no data. If something doesn't work, or a joke goes too far, [open an issue](https://github.com/kono-mika/actually-funny-skill/issues).
 
 ## Research behind it
 

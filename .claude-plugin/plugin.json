@@ -1,7 +1,19 @@
 {
   "name": "actually-funny-skill",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Makes AI assistants genuinely funny: simple jokes people get on the first read, instead of puns and polite whimsy.",
   "license": "MIT",
-  "keywords": ["humor", "comedy", "writing", "roast", "satire"]
+  "keywords": [
+    "humor",
+    "comedy",
+    "writing",
+    "roast",
+    "satire"
+  ],
+  "author": {
+    "name": "kono-mika",
+    "url": "https://github.com/kono-mika"
+  },
+  "homepage": "https://github.com/kono-mika/actually-funny-skill",
+  "repository": "https://github.com/kono-mika/actually-funny-skill"
 }
